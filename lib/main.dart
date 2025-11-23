@@ -1,9 +1,11 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:temp/pages/ImageGallary.dart';
 import 'package:temp/pages/patient_home_page.dart';
 import 'package:temp/pages/splash.dart';
-
+import 'package:temp/pages/upload_image.dart';
+import 'firebase_options.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -11,13 +13,13 @@ void main() async {
   if (kIsWeb) {
     await Firebase.initializeApp(
       options: const FirebaseOptions(
-        apiKey: "AIzaSyAq8oueRrcyLrkC3KUikJDiAtI2CladByM",
-        authDomain: "hackathonproject-fbf26.firebaseapp.com",
-        projectId: "hackathonproject-fbf26",
-        storageBucket: "hackathonproject-fbf26.firebasestorage.app",
-        messagingSenderId: "189759224181",
-        appId: "1:189759224181:web:8acb2a6290b53aa041fb3c",
-        measurementId: "G-5VF93NHJZR",
+        apiKey: 'AIzaSyC-pJO_CA5JUBw4B7GnXVt0SXogq0z2_0c',
+        appId: '1:527847440453:web:a44af869c5563b6928a32c',
+        messagingSenderId: '527847440453',
+        projectId: 'abcd123-3c620',
+        authDomain: 'abcd123-3c620.firebaseapp.com',
+        storageBucket: 'abcd123-3c620.firebasestorage.app',
+        measurementId: 'G-EJVQRBQZGR',
       ),
     );
   } else {
@@ -41,7 +43,7 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: splash(), // Or Splash(), based on logic
+      home:splash(), // Or Splash(), based on logic
     );
   }
 }
